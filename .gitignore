@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+backend/gym_tracker.db
+
+# Node
+frontend/node_modules/
+
+# Build
+frontend/dist/
+
+# Env
+.env
+.env.local
